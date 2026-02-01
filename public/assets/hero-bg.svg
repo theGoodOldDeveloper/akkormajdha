@@ -1,0 +1,32 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="softSky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FCE8F2" />
+      <stop offset="50%" stop-color="#E8F4FF" />
+      <stop offset="100%" stop-color="#F7F4E9" />
+    </linearGradient>
+    <radialGradient id="bubbleA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(400 200) rotate(50) scale(320 240)">
+      <stop offset="0%" stop-color="#F9D7E5" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#F9D7E5" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="bubbleB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1200 250) rotate(20) scale(350 260)">
+      <stop offset="0%" stop-color="#C9E7FF" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#C9E7FF" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="bubbleC" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(900 650) rotate(-10) scale(420 300)">
+      <stop offset="0%" stop-color="#FFE8B5" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#FFE8B5" stop-opacity="0" />
+    </radialGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%" filterUnits="objectBoundingBox">
+      <feGaussianBlur stdDeviation="25" />
+    </filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#softSky)" />
+  <g filter="url(#blur)">
+    <circle cx="400" cy="200" r="280" fill="url(#bubbleA)" />
+    <circle cx="1200" cy="250" r="300" fill="url(#bubbleB)" />
+    <circle cx="900" cy="650" r="340" fill="url(#bubbleC)" />
+  </g>
+  <path d="M0 700 C 200 620, 400 760, 600 690 C 800 620, 1000 780, 1200 720 C 1400 660, 1500 720, 1600 680 L 1600 900 L 0 900 Z" fill="#F3DDEA" opacity="0.45" />
+  <path d="M0 760 C 240 700, 420 820, 660 780 C 900 740, 1100 840, 1400 800 C 1520 780, 1560 820, 1600 800 L 1600 900 L 0 900 Z" fill="#D6F0EC" opacity="0.5" />
+</svg>
